@@ -1,0 +1,64 @@
+name: izystand_theme
+display_name: "IZY STAND Theme"
+version: 1.0.0
+author:
+  name: "IZY STAND Team"
+  email: "contact@izystand.com"
+  url: "https://www.izystand.com"
+
+meta:
+  compatibility:
+    from: 1.7.0.0
+    to: 8.0.0
+
+assets:
+  css:
+    all:
+      - id: theme-main
+        path: assets/css/theme.css
+        media: all
+        priority: 100
+      - id: izystand-theme
+        path: assets/css/izystand-theme.css
+        media: all
+        priority: 150
+        
+  js:
+    head:
+      - id: theme-head
+        path: assets/js/theme.js
+        priority: 100
+    bottom:
+      - id: izystand-theme
+        path: assets/js/izystand-theme.js
+        priority: 150
+        
+global_settings:
+  default_layout: layout-full-width
+  image_settings:
+    format: jpg
+    quality: 90
+    
+modules:
+  to_install:
+    - izystand
+    - ps_imageslider
+    - ps_featuredproducts
+    
+hooks:
+  custom_hooks:
+    - name: displayIzystandGallery
+      title: "IZY STAND Gallery"
+      description: "Display photo gallery"
+    - name: displayIzystandVideo
+      title: "IZY STAND Video"
+      description: "Display montage video"
+      
+pages:
+  custom_pages:
+    - name: stands
+      title: "Nos Stands"
+      content: "Découvrez notre gamme de stands"
+    - name: commander
+      title: "Commander"
+      content: "Formulaire de commande"
